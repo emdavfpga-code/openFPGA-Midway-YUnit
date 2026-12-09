@@ -12,3 +12,13 @@ Individual game packages appear under **Arcade**. The complete package also adds
 2. Aim with the D-pad. For the left gun, press and release **A** at the top-left, center and bottom-right targets.
 3. With no second controller connected, repeat the three targets using **X** for the right gun. Release the button between targets.
 4. After **Calibration Successful**, disable **Service Menu**. Press **Select** for credit, **Start** to play and **A** to fire.
+
+## Pocket screenshots
+
+| Smash T.V. title | Smash T.V. arena | Terminator 2 title |
+| --- | --- | --- |
+| ![Smash T.V. title](20261209_093102.png) | ![Smash T.V. arena](20261209_093116.png) | ![Terminator 2 title](20261209_093424.png) |
+
+| Terminator 2 gameplay | Total Carnage title | Total Carnage boss fight |
+| --- | --- | --- |
+| ![Terminator 2 gameplay](20261209_093445.png) | ![Total Carnage title](20261209_092946.png) | ![Total Carnage boss fight](20261209_092856.png) |
