@@ -22,3 +22,9 @@ Individual game packages appear under **Arcade**. The complete package also adds
 | Terminator 2 gameplay | Total Carnage title | Total Carnage boss fight |
 | --- | --- | --- |
 | ![Terminator 2 gameplay](20261209_093445.png) | ![Total Carnage title](20261209_092946.png) | ![Total Carnage boss fight](20261209_092856.png) |
+
+## Support
+
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
